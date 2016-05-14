@@ -1,0 +1,3 @@
+Welcome to the Personal-Belongings 
+Well,Hello there!
+Em SX. First of all em an IT learner or can say a Software Engineering student. This is ma first website as a student so, If anything wrong in ma website plz let me know :B. Tyvm....    
